@@ -10,7 +10,6 @@ This Python script provides a simple way to **search SNOMED CT concepts** and th
 
 ## Requirements
 - Python 3.7+
-- tabulate (optional, for pretty-printing tables)
 - SNOMED CT International RF2 Snapshot files (from [NHS TRUD](https://isd.digital.nhs.uk/trud)) following files in your SNOMED CT directory (e.g., `C:\SNOWMED\Terminology`):
 
 - `sct2_Concept_Snapshot_INT_20250201.txt`
@@ -62,3 +61,4 @@ SNOMED CT content is subject to licensing from SNOMED International.
 
 **Author:** Aruna Saravanapandian  
 **Contact:** arunasaravanapandian@gmail.com
+
